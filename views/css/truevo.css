@@ -1,0 +1,143 @@
+/**
+ * Truevo Subscriptions Module CSS
+ * Frontend and Backend styles
+ */
+
+/* Subscription Info Styles */
+.truevo-subscription-info {
+    margin: 10px 0;
+    padding: 12px;
+    background: #f8f9fa;
+    border-left: 4px solid #007cba;
+    border-radius: 4px;
+}
+
+.subscription-badge {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 14px;
+}
+
+.subscription-badge i {
+    color: #007cba;
+    font-size: 18px;
+}
+
+.trial-info {
+    margin-top: 8px;
+    color: #28a745;
+    font-weight: 500;
+    font-size: 13px;
+}
+
+/* Payment Option Styles */
+.truevo-payment-info {
+    padding: 15px 0;
+}
+
+.payment-description {
+    margin-bottom: 12px;
+    color: #666;
+    font-size: 14px;
+    line-height: 1.4;
+}
+
+.security-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.security-badges .badge {
+    padding: 6px 10px;
+    font-size: 12px;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    border-radius: 12px;
+    font-weight: 500;
+}
+
+.security-badges .badge-success {
+    background-color: #28a745;
+    color: white;
+}
+
+.security-badges .badge-info {
+    background-color: #17a2b8;
+    color: white;
+}
+
+/* Customer Account Styles */
+.truevo-customer-account .link-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-decoration: none;
+    color: #333;
+    transition: all 0.3s ease;
+}
+
+.truevo-customer-account .link-item:hover {
+    background-color: #f8f9fa;
+    border-color: #007cba;
+    text-decoration: none;
+}
+
+.truevo-customer-account .link-item i {
+    font-size: 24px;
+    color: #007cba;
+}
+
+/* Admin Styles */
+.truevo-admin-panel {
+    margin: 20px 0;
+}
+
+.truevo-admin-panel .panel-heading {
+    background-color: #f8f9fa;
+    border-bottom: 1px solid #dee2e6;
+}
+
+.truevo-admin-panel .subscription-status {
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.truevo-admin-panel .status-active {
+    background-color: #d4edda;
+    color: #155724;
+}
+
+.truevo-admin-panel .status-paused {
+    background-color: #fff3cd;
+    color: #856404;
+}
+
+.truevo-admin-panel .status-cancelled {
+    background-color: #f8d7da;
+    color: #721c24;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .security-badges {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    .truevo-subscription-info {
+        padding: 10px;
+    }
+    
+    .subscription-badge {
+        font-size: 13px;
+    }
+}
